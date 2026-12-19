@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+:root{--bg:#f7f6f2;--ink:#172721;--muted:#7b8980;--line:#e4e8df;--green:#17754f;--pale:#eaf4ed;--orange:#f3a449}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}::selection{background:#c9e6d2}.display{font-family:'Space Grotesk',sans-serif}.mono{font-family:'DM Mono',monospace}.mesh{background-image:radial-gradient(#1a74501c .8px,transparent .8px);background-size:17px 17px}.chat-scroll{scrollbar-width:thin;scrollbar-color:#dce4dc transparent}.dots{animation:pulse 1.3s infinite}@keyframes pulse{50%{opacity:.35}}textarea{resize:vertical}
+
